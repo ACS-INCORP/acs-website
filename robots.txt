@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arizonacommercialservices.com/sitemap.xml
