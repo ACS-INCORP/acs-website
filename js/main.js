@@ -104,8 +104,8 @@
     var ft = function (px) { var t = Math.round(px / G * 2) / 2, f = Math.floor(t), i = Math.round((t - f) * 12); return f + "'-" + i + '"'; };
     function drawGrid() {
       ctx.clearRect(0, 0, W, H);
-      for (var x = 0; x <= W; x += G) { ctx.strokeStyle = x % (G * 5) === 0 ? "rgba(36,39,252,.45)" : "rgba(255,255,255,.045)"; ctx.lineWidth = x % (G * 5) === 0 ? 1.5 : 1; ctx.beginPath(); ctx.moveTo(x + .5, 0); ctx.lineTo(x + .5, H); ctx.stroke(); }
-      for (var y2 = 0; y2 <= H; y2 += G) { ctx.strokeStyle = y2 % (G * 5) === 0 ? "rgba(36,39,252,.45)" : "rgba(255,255,255,.045)"; ctx.lineWidth = y2 % (G * 5) === 0 ? 1.5 : 1; ctx.beginPath(); ctx.moveTo(0, y2 + .5); ctx.lineTo(W, y2 + .5); ctx.stroke(); }
+      for (var x = 0; x <= W; x += G) { ctx.strokeStyle = x % (G * 5) === 0 ? "rgba(30,102,255,.30)" : "rgba(255,255,255,.045)"; ctx.lineWidth = x % (G * 5) === 0 ? 1.5 : 1; ctx.beginPath(); ctx.moveTo(x + .5, 0); ctx.lineTo(x + .5, H); ctx.stroke(); }
+      for (var y2 = 0; y2 <= H; y2 += G) { ctx.strokeStyle = y2 % (G * 5) === 0 ? "rgba(30,102,255,.30)" : "rgba(255,255,255,.045)"; ctx.lineWidth = y2 % (G * 5) === 0 ? 1.5 : 1; ctx.beginPath(); ctx.moveTo(0, y2 + .5); ctx.lineTo(W, y2 + .5); ctx.stroke(); }
     }
     function spawn() {
       var horiz = Math.random() < .55, len = G * (4 + Math.floor(Math.random() * 10));
